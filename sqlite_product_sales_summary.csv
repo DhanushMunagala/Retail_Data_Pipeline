@@ -1,0 +1,4 @@
+product,order_count,units_sold,total_revenue
+keyboard,2,3,75.0
+monitor,1,1,180.0
+mouse,2,5,75.0

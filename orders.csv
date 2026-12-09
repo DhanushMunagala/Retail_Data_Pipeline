@@ -1,0 +1,4 @@
+Order ID,Order Date,Product,Quantity,Unit Price
+A101,2026-11-01, keyboard ,2,25.00
+A102,2026-11-01,mouse,3,15.00
+A103,2026-11-02,monitor,-1,180.00

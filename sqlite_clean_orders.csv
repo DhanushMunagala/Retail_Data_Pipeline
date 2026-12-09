@@ -1,0 +1,6 @@
+order_id,order_date,product,quantity,unit_price,source_file,revenue
+A101,2026-11-01,keyboard,2,25.0,orders.csv,50.0
+A102,2026-11-01,mouse,3,15.0,orders.csv,45.0
+A104,2026-11-02,keyboard,1,25.0,orders.json,25.0
+A106,2026-11-03,mouse,2,15.0,orders.xlsx,30.0
+A107,2026-11-03,monitor,1,180.0,orders.xlsx,180.0

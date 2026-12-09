@@ -1,0 +1,5 @@
+[
+  {"order_id":"A102","order_date":"2026-11-01","product":"Mouse","quantity":3,"unit_price":15},
+  {"order_id":"A104","order_date":"2026-11-02","product":"keyboard","quantity":1,"unit_price":25},
+  {"order_id":"A105","order_date":"bad-date","product":"Mouse","quantity":2,"unit_price":15}
+]
